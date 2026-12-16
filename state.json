@@ -341,6 +341,13 @@
     ]
    },
    "error": ""
+  },
+  "2026-12-17": {
+   "date": "2026-12-17",
+   "path": "/media/2026/12/6b22d641b7e73_GPV.png",
+   "uploaded": "2026-12-16T18:19:45+00:00",
+   "queues": null,
+   "error": "не картинка: cannot identify image file <_io.BytesIO object at 0x76bd1f51c860>"
   }
  },
  "reminded": [
