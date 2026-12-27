@@ -159,7 +159,9 @@
    "error": ""
   }
  },
- "reminded": [],
+ "reminded": [
+  "496085653|2026-12-27|870"
+ ],
  "offset": 190975509,
  "heartbeat": "2026-W52",
  "commands_version": 4
